@@ -1,4 +1,16 @@
 /* Compact academic layout, inspired by yechao-zhang.github.io. */
+@font-face {
+  font-family: 'Computer Modern Concrete';
+  src: url('../fonts/concrete/cmunorm.woff') format('woff');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Computer Modern Concrete';
+  src: url('../fonts/concrete/cmunobx.woff') format('woff');
+  font-weight: 700;
+  font-display: swap;
+}
 :root {
   --ink: #494e52;
   --strong: #31363b;
@@ -29,7 +41,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font: 19px/1.6 'Trebuchet MS', Helvetica, Arial, sans-serif;
+  font: 19px/1.6 'DM Sans', system-ui, sans-serif;
 }
 a {
   color: var(--link);
@@ -40,7 +52,7 @@ a {
 }
 a:hover { color: var(--hover); }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; }
-h1, h2, h3 { color: var(--strong); line-height: 1.3; }
+h1, h2, h3 { color: var(--strong); font-family: 'Computer Modern Concrete', Georgia, serif; line-height: 1.3; }
 p { margin: 0 0 12px; }
 .container {
   display: grid;
